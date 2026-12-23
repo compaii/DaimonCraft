@@ -1,5 +1,7 @@
 # DaimonCraft contributor context
 
+Read [NORTE.md](NORTE.md), this project's map, before planning, reviewing or ruling on work here.
+
 Read README.md, docs/design/ARCHITECTURE.md, docs/design/COGNITION.md and
 docs/ROADMAP.md before changing behavior. GitHub Issues own actionable work.
 For the independent development server read docs/SERVER.md. Its native Java
